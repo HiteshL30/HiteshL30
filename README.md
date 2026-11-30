@@ -1,6 +1,6 @@
 ### <h1 align="center">Hi 👋, I'm Hitesh Lanjewar</h1>
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&center=true&vCenter=true&width=650&lines=Hi+%F0%9F%91%8B%2C+I'm+Hitesh+Lanjewar;Aspiring+DevOps+Engineer;Cloud+%26+Automation+Enthusiast;Building+CI%2FCD+Pipelines" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&center=true&vCenter=true&width=650&lines=Hi+%F0%9F%91%8B%2C+I'm+Hitesh+Lanjewar" alt="Typing SVG" />
 </p>
 
 ### <h3 align="center">Aspiring DevOps Engineer | Cloud & Automation Enthusiast</h3>
